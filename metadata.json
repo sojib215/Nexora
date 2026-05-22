@@ -1,0 +1,6 @@
+{
+  "name": "Nexora",
+  "description": "A premium fashion e-commerce website for a modern clothing brand. Futuristic, luxury, and minimal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
